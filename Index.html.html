@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Host Warning Management | Diyo Live</title>
+<style>
+:root{--navy:#061c43;--blue:#0878d8;--red:#e91d2b;--gold:#ffbd18;--bg:#edf4ff;--ink:#10224a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#061b41,#0b4d91 240px,#eaf2ff 240px);color:var(--ink)}
+header{color:white;padding:20px 16px 24px;background:linear-gradient(120deg,#061b41,#064b91);border-bottom:4px solid #39a3ff}
+.head{max-width:1000px;margin:auto;display:flex;align-items:center;gap:12px}.logo{font-size:42px}.head h1{font-size:clamp(24px,6vw,38px);margin:0;line-height:1.05}.head h1 span{color:#ffc928}.head p{margin:6px 0 0;color:#d9eaff;font-size:13px}
+main{max-width:1000px;margin:auto;padding:14px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{background:#fff;border:1px solid #c9dcff;border-radius:16px;padding:14px;box-shadow:0 4px 12px #0c3c7712;display:flex;gap:10px;align-items:center;min-height:92px}
+.card .ico{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:white;font-size:22px;background:linear-gradient(135deg,#0b8de9,#063b83);flex-shrink:0}
+.card.red .ico{background:linear-gradient(135deg,#ff4747,#b90016)}.card.gold .ico{background:linear-gradient(135deg,#ffc928,#e87500)}
+.card small{display:block;font-weight:700;color:#314469;font-size:12px}.card strong{font-size:clamp(21px,5vw,29px);line-height:1.2;display:block}
+.section{margin-top:14px;background:white;border:1px solid #c8ddff;border-radius:16px;overflow:hidden;box-shadow:0 4px 12px #0c3c7712}
+.section-title{background:linear-gradient(90deg,#06336c,#087dd8);color:white;padding:12px 14px;font-weight:800;font-size:16px}
+.summary{padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.statbox{border-radius:12px;background:#f4f8ff;padding:12px;border:1px solid #e0ebff}
+.statbox h3{font-size:13px;margin:0 0 8px}.bars{display:flex;flex-direction:column;gap:8px}.barrow{display:grid;grid-template-columns:64px 1fr 42px;gap:6px;align-items:center;font-size:12px}.track{height:9px;background:#e4eaf5;border-radius:20px;overflow:hidden}.fill{height:100%;background:#1381e6;border-radius:20px}.fill.orange{background:#f68b00}.fill.purple{background:#913bd0}.fill.red{background:#ed2734}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:12px}.filters label{font-size:12px;font-weight:700;color:#294267}.filters input,.filters select{width:100%;margin-top:5px;padding:11px;border:1px solid #c6d8f2;border-radius:10px;background:#fff;font:inherit;color:#14264b}
+.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:collapse;min-width:720px;font-size:12px}.table th{background:#092d60;color:white;padding:10px;text-align:left;white-space:nowrap}.table td{padding:10px;border-bottom:1px solid #e3ebf8;white-space:nowrap}.table tr:nth-child(even){background:#f4f8ff}.pill{display:inline-block;border-radius:20px;padding:4px 10px;font-weight:800}.yes{background:#d7f6e1;color:#08703b}.no{background:#ffe0e2;color:#b40020}.none{background:#edf0f7;color:#34415e}.footer{margin:16px 0 6px;text-align:center;color:#e9f5ff;font-size:12px;padding:16px;background:#061b41;border-radius:14px}
+.empty{padding:24px;text-align:center;color:#62728f}
+@media(min-width:700px){.cards{grid-template-columns:repeat(4,1fr)}.summary{grid-template-columns:repeat(3,1fr)}.filters{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="head"><div class="logo">🐧</div><div><h1>Host Warning<br><span>Management</span></h1><p>DIYO LIVE • Safe & Fair Community</p></div></div></header>
+<main>
+<section class="cards">
+<div class="card"><div class="ico">👥</div><div><small>Total Hosts</small><strong>500,000</strong></div></div>
+<div class="card red"><div class="ico">⚠️</div><div><small>Total Warnings</small><strong>2,347</strong></div></div>
+<div class="card red"><div class="ico">🚫</div><div><small>Banned Hosts</small><strong>0</strong></div></div>
+<div class="card gold"><div class="ico">🎁</div><div><small>Reward Removed</small><strong>0</strong></div></div>
+<div class="card"><div class="ico">🛡️</div><div><small>Active Hosts</small><strong>420,000</strong></div></div>
+</section>
+<section class="section"><div class="section-title">📊 Warning Overview</div><div class="summary">
+<div class="statbox"><h3>Warnings by Duration</h3><div class="bars"><div class="barrow"><span>5 Min</span><div class="track"><div class="fill" style="width:40%"></div></div><b>40%</b></div><div class="barrow"><span>10 Min</span><div class="track"><div class="fill orange" style="width:35%"></div></div><b>35%</b></div><div class="barrow"><span>15 Min</span><div class="track"><div class="fill purple" style="width:25%"></div></div><b>25%</b></div></div></div>
+<div class="statbox"><h3>Reasoning</h3><div class="bars"><div class="barrow"><span>Black Screen</span><div class="track"><div class="fill" style="width:60%"></div></div><b>60%</b></div><div class="barrow"><span>Not on Screen</span><div class="track"><div class="fill red" style="width:40%"></div></div><b>40%</b></div></div></div>
+<div class="statbox"><h3>Platform Status</h3><p style="margin:4px 0;font-size:14px">🛡️ Keep platform safe</p><p style="margin:4px 0;font-size:14px">⚖️ Take action fairly</p><p style="margin:4px 0;font-size:14px">⭐ Support good hosts</p></div>
+</div></section>
+<section class="section"><div class="section-title">🔎 Host Warning Records (View Only)</div>
+<div class="filters">
+<label>Search Host ID / Name<input id="search" placeholder="Search by name or ID…"></label>
+<label>Warning Time<select id="duration"><option value="">All</option><option>5 Min</option><option>10 Min</option><option>15 Min</option></select></label>
+<label>Reason<select id="reason"><option value="">All</option><option>Black Screen</option><option>Not on Screen</option></select></label>
+<label>Action Taken<select id="action"><option value="">All</option><option>Ban</option><option>Reward Removed</option><option>Both</option><option>Warning</option></select></label>
+</div>
+<div class="table-wrap"><table class="table"><thead><tr><th>#</th><th>Host ID</th><th>Host Name</th><th>Warning Time</th><th>Reason</th><th>Host Response</th><th>Action Taken</th><th>By</th><th>Date & Time</th></tr></thead><tbody id="rows"></tbody></table></div><div id="empty" class="empty" style="display:none">No matching records found.</div></section>
+<div class="footer">Diyo Live • Read-only dashboard • Data editing and deletion are disabled on this page.</div>
+</main>
+<script>
+const records=[
+{ id:"10003",name:"StarHost",duration:"5 Min",reason:"Black Screen",response:"Yes",action:"Warning",by:"Admin",date:"28-11-2026 14:32"},
+{ id:"10005",name:"CoolHost",duration:"10 Min",reason:"Not on Screen",response:"No",action:"Warning",by:"Mod",date:"28-11-2026 13:20"},
+{ id:"10007",name:"LuckyHost",duration:"15 Min",reason:"Black Screen",response:"Yes",action:"Warning",by:"Admin",date:"28-11-2026 12:15"},
+{ id:"10009",name:"DreamHost",duration:"5 Min",reason:"Not on Screen",response:"No",action:"Warning",by:"Mod",date:"28-11-2026 11:50"},
+{ id:"10011",name:"ProHost",duration:"10 Min",reason:"Black Screen",response:"Yes",action:"Warning",by:"Admin",date:"28-11-2026 10:28"}
+];
+const rows=document.getElementById('rows');
+function render(){const q=document.getElementById('search').value.toLowerCase(),d=document.getElementById('duration').value,r=document.getElementById('reason').value,a=document.getElementById('action').value;
+const found=records.filter(x=>(x.id+x.name).toLowerCase().includes(q)&&(!d||x.duration===d)&&(!r||x.reason===r)&&(!a||x.action===a));
+rows.innerHTML=found.map((x,i)=>`<tr><td>${i+1}</td><td>${x.id}</td><td>${x.name}</td><td>${x.duration}</td><td>${x.reason}</td><td><span class="pill ${x.response==='Yes'?'yes':'no'}">${x.response}</span></td><td><span class="pill none">${x.action}</span></td><td>${x.by}</td><td>${x.date}</td></tr>`).join('');
+document.getElementById('empty').style.display=found.length?'none':'block'}
+['search','duration','reason','action'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+render();
+</script>
+</body>
+</html>
